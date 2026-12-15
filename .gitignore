@@ -4,7 +4,6 @@ dist/
 .angular/
 .npm/
 .pnpm-store/
-tests/
 
 # Playwright & Reportes de Pruebas
 test-results/
