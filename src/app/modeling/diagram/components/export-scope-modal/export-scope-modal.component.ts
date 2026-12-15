@@ -1,7 +1,7 @@
 import { Component, input, output, HostListener } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
-export type ExportFormat = 'sql' | 'json' | 'png' | 'xmi' | 'codegen';
+export type ExportFormat = 'sql' | 'json' | 'png' | 'svg' | 'xmi' | 'codegen';
 
 @Component({
   selector: 'app-export-scope-modal',
@@ -33,6 +33,8 @@ export class ExportScopeModalComponent {
         return 'Esquema JSON';
       case 'png':
         return 'Imagen PNG';
+      case 'svg':
+        return 'Vectorial SVG';
       case 'xmi':
         return 'Modelo UML XMI 2.1';
       case 'codegen':

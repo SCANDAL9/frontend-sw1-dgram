@@ -49,6 +49,7 @@ export class ExplorerSidebarComponent {
   exportJson = output<void>();
   exportXmi = output<void>();
   exportPng = output<void>();
+  exportSvg = output<void>();
 
   readonly sidebarSearch = signal('');
   readonly showCatalogModal = signal(false);

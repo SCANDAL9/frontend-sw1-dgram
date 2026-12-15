@@ -72,6 +72,21 @@ export class BoardExportCoordinatorService {
         }
         break;
       }
+
+      case 'svg': {
+        if (!flowHost) return;
+        try {
+          await this.exportSvc.toSvg(flowHost, 'diagram.svg', targetIds);
+          this.toast.success(
+            scope === 'selected'
+              ? 'Vectorial SVG (seleccionados) guardado'
+              : 'Vectorial SVG guardado'
+          );
+        } catch {
+          this.toast.error('Error al exportar SVG');
+        }
+        break;
+      }
     }
   }
 }

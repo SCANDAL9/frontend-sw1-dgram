@@ -272,6 +272,10 @@ export class BoardComponent implements OnInit, OnDestroy, CanWarnGuestLeave {
     this.initiateExport('png');
   }
 
+  exportSVG(): void {
+    this.initiateExport('svg');
+  }
+
   initiateExport(format: ExportFormat): void {
     const selected = this.canvasRef?.selectedEntityIds() || [];
     if (selected.length > 0) {
